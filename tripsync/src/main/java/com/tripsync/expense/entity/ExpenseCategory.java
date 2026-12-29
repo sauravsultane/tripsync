@@ -1,6 +1,6 @@
 package com.tripsync.expense.entity;
 
-public enum ExpencesCategory {
+public enum ExpenseCategory {
     ACCOMMODATION,
     FOOD,
     TRAVEL,

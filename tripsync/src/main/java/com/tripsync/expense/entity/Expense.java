@@ -5,6 +5,7 @@ import com.tripsync.common.entity.BaseEntity;
 import com.tripsync.trip.entity.Trip;
 import com.tripsync.user.entity.User;
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -41,7 +42,7 @@ public class Expense extends BaseEntity {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 50)
-    private ExpencesCategory category;
+    private ExpenseCategory category;
 
 
     @Column(nullable = false, precision = 12 , scale =2)
@@ -50,4 +51,7 @@ public class Expense extends BaseEntity {
     @Column(name = "expense_date", nullable = false)
     private LocalDate expenseDate;
 
+//    public void setCategory(@NotNull ExpenseCategory category) {
+//
+//    }
 }
